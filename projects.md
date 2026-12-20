@@ -12,4 +12,13 @@ Voici les travaux et projets que j'ai réalisés.
 * [Consulter la page explicative du projet](page/project_bijection_D_P.md)
 
 ---
+## Développement
+
+### [Projet : Le Désert interdit, un jeu coopératif en Java](page/project_desert_interdit.md)
+*Projet de POGL (L3) réalisé en binôme à l'Université Paris‑Saclay.*
+* **Concepts clés :** Java, Swing, architecture modèle‑vue‑contrôleur, programmation orientée objet, pixel art.
+* [Consulter la page du projet](page/project_desert_interdit.md)
+
+---
+
 [Retour à l'accueil](README.md)
