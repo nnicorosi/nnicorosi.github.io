@@ -24,6 +24,8 @@
 - Pass Ton Hack d’Abord 2023–2024 — Hacking éthique en équipe  
 - Concours OZINT 2024 — Analyse OSINT  
 
+## Autres certificactions 
+- certificat en histoire de l'art validé par Sorbonne Université
 ---
 
 ## Expériences Professionnelles
