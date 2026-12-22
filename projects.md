@@ -19,6 +19,11 @@ Voici les travaux et projets que j'ai réalisés.
 * **Concepts clés :** Java, Swing, architecture modèle‑vue‑contrôleur, programmation orientée objet, pixel art.
 * [Consulter la page du projet](page/project_desert_interdit.md)
 
+### [Projet : Le bruit d'une note, simuler les biais de correction](page/project_bruit_notes.md)
+*Projet personnel en Python, d'après l'article « Docimologie critique ».*
+* **Concepts clés :** docimologie, simulation aléatoire, lois de probabilité, interface tkinter.
+* [Consulter la page du projet](page/project_bruit_notes.md)
+
 ---
 
 [Retour à l'accueil](README.md)
