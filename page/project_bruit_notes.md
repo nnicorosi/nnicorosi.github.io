@@ -76,8 +76,8 @@ Le calcul (`signe`, `BRUITS`, `simuler`) est séparé de l’affichage (`Applica
 Il s’agit d’une simulation reposant sur des hypothèses. Elle montre qu’une note isolée est une mesure incertaine d’une performance ; elle ne montre ni qu’il faut supprimer la notation, ni qu’une autre méthode serait meilleure. L’article lui‑même ne conclut pas à un rejet absolu de la notation subjective. Les limites sont détaillées dans le rapport.
 
 ## Démarche
+J'ai utilisé un assistant IA pour m'aider, notamment dans le choix des formules mathématiques. En effet, j'ai eut certains problemes pour rendre ces approximations cohérantes avec le reste de l'article. 
 
-Ce projet a été réalisé avec l’aide d’un assistant IA (Claude), utilisé pour construire et relire le code et le rapport.
 
 ---
 
