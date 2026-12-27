@@ -73,10 +73,6 @@ Pour une même copie (valeur de référence 10), on mesure l’écart‑type σ 
 
 Cette simulation montre qu’une note isolée est une mesure incertaine d’une performance. Elle ne montre ni qu’il faut supprimer la notation, ni qu’une autre méthode serait meilleure : l’article lui‑même ne conclut pas à un rejet absolu de la notation subjective. Elle ne reproduit pas non plus le chiffre de 44 % de verdicts modifiés rapporté dans l’article (92 sur 210), et ses intensités sont des hypothèses réglables, pas des mesures.
 
-## Démarche
-
-Ce projet a été repris depuis le début, avec un assistant IA (Claude) utilisé comme tuteur : il m’a posé des questions, vérifié mes calculs et signalé des erreurs. Une première version du projet avait été réalisée avec une aide beaucoup plus directe de l’assistant.
-
 ---
 
 ## Annexes
